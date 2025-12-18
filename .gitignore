@@ -1,0 +1,11 @@
+*.in
+*.exe
+*.lib
+.vscode/
+*.ilk
+*.pdb
+*.pdf
+*.txt
+*.dll
+output/
+sokoban copy.hpp
